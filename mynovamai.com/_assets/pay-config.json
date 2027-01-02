@@ -1,0 +1,49 @@
+{
+  "version": "v1_crypto_direct",
+  "display_host": "mynovamai.com",
+  "brand": "Mynovam",
+  "vertical": "lifestyle",
+  "wallets": {
+    "usdt_bep20": {
+      "label": "USDT (BEP-20 · BNB Smart Chain)",
+      "symbol": "USDT",
+      "network": "BNB Smart Chain (BEP-20)",
+      "chain_id": "0x38",
+      "address": "0x8536bbd11a5d79dcbde04f8d3aeb3afb71a1b589",
+      "contract": "0x55d398326f99059fF775485246999027B3197955",
+      "decimals": 18,
+      "confirmations": 30,
+      "rpc_urls": [
+        "https://bsc-rpc.publicnode.com",
+        "https://bsc.publicnode.com"
+      ],
+      "explorer_tx": "https://bscscan.com/tx/"
+    },
+    "btc": {
+      "label": "Bitcoin (BTC · Native SegWit)",
+      "symbol": "BTC",
+      "network": "Bitcoin Mainnet",
+      "address": "bc1qw8g0fhd8m2xcdvematra6aul9tye7xxmr8c5ge",
+      "confirmations": 2,
+      "api_url": "https://mempool.space/api",
+      "fallback_usd_rate": 95000,
+      "explorer_tx": "https://mempool.space/tx/"
+    }
+  },
+  "plans": [
+    {
+      "id": "member",
+      "name": "Member Access",
+      "usd": 9,
+      "period": "30 days",
+      "desc": "Printable collections, ad-free reading & full archive"
+    },
+    {
+      "id": "annual",
+      "name": "Annual Pass",
+      "usd": 49,
+      "period": "365 days",
+      "desc": "Full year member access, seasonal guides & offline kits"
+    }
+  ]
+}

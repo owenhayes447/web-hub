@@ -1,0 +1,95 @@
+:root{--ink:#17231d;--green:#00693b;--brown:#704527;--paper:#ecefe7;--line:#c5cec2;--muted:#506059;--serif:"Young Serif",Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:400 17px/1.6 Overpass,"Segoe UI",system-ui,sans-serif}
+button,a{color:inherit;transition:background .18s,color .18s,filter .18s;cursor:pointer}
+a{text-underline-offset:4px}
+button{border:none;background:none;padding:0;font:inherit}
+button:hover,a:hover{color:var(--green)}
+:focus-visible{outline:3px solid #155cbb;outline-offset:4px}
+.skip{position:fixed;top:-90px;background:white;z-index:10;padding:10px}.skip:focus{top:0}
+header{height:60px;position:sticky;top:0;z-index:5;transition:background .2s}
+header.scrolled{background:#ecefe7f7;box-shadow:0 1px 5px #17231d1a}
+nav,.row,.levels{display:flex;align-items:center}
+nav{height:100%;padding:0 18px;gap:12px}
+.sign,.pin span,.primary{background:var(--green);color:white;box-shadow:inset 0 0 0 2px white,0 0 0 2px var(--green);border-radius:5px}
+.sign,.row,.how,small,.intro b,.pin,.levels,.cards em,footer strong{font:900 13px/1.25 Overpass,system-ui,sans-serif;text-transform:uppercase;letter-spacing:1px}
+.sign{display:inline-block;text-decoration:none;padding:8px 11px 6px}
+.brown,.pin span{background:var(--brown);box-shadow:inset 0 0 0 1.5px #fff,0 0 0 2px var(--brown),0 3px 6px #0002}
+.icon{display:grid;place-items:center;width:36px;height:40px}.icon:first-of-type{margin-left:auto}
+.icon svg{width:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.sign:hover,.primary:hover,.pin:hover{filter:brightness(1.16);color:white}
+main{margin-top:-60px}
+.hero{height:clamp(780px,89svh,990px);position:relative;isolation:isolate;text-align:center;background:linear-gradient(#e9ede5,#bad1d3 43%)}
+.play .hero{height:max(780px,100svh)}
+canvas,.markers{position:absolute;inset:0;width:100%;height:100%}
+canvas{z-index:-1}
+.boat,.light{position:absolute;transform:translate(-50%,-92%);width:clamp(35px,4.4vw,82px);left:12%;top:48%}
+.light{left:92%;top:60%;width:clamp(37px,4vw,72px)}
+.intro{padding-top:57px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.cards strong{font:400 clamp(34px,4vw,52px)/1.14 var(--serif);letter-spacing:-.04em}
+.intro h1{font-size:clamp(74px,7vw,100px);line-height:1;letter-spacing:-.065em;margin-bottom:6px}
+.intro b,small{color:var(--green);letter-spacing:3.5px}
+.intro p,.intro strong{font-size:15px;line-height:1.55}.intro p{margin-top:11px;font-weight:600}
+.markers{pointer-events:none}
+.pin{position:absolute;pointer-events:auto;transform:translate(-50%,-100%);color:white;display:grid;justify-items:center;gap:25px;padding:8px 4px 0}
+.pin span{padding:6px 9px 5px;white-space:nowrap;font-size:11px;letter-spacing:.65px}
+.pin i{width:20px;height:20px;background:#fff9dc;border:3px solid var(--ink);border-radius:50%;box-shadow:0 0 0 2px #fff8,0 2px 6px #0003;margin-bottom:-10px}
+.pin.lit i{background:#ffbf13;transform:scale(1.26);box-shadow:0 0 0 2px #f4ae07,0 0 22px 10px #fff5b4}
+.pin.lit span{background:var(--green);box-shadow:inset 0 0 0 1.5px white,0 0 0 2px var(--green)}
+.dark .pin:not(.lit) span{background:#241509}
+.panel{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);width:min(560px,94%);background:#f7f9f1f7;border-radius:18px;box-shadow:0 6px 26px #26301640;padding:17px 16px 10px}
+.primary{font-size:21px;font-weight:900;width:100%;padding:12px;border-radius:10px;box-shadow:inset 0 0 0 2px white,0 0 0 4px var(--green);margin:2px 0 6px}
+.how{height:52px;color:var(--muted);letter-spacing:1.5px}
+.row{border-top:1px solid var(--line);justify-content:space-between;padding:10px 0 6px;color:var(--muted);font-size:12px}
+.row a,.row button{font:inherit;text-transform:inherit;letter-spacing:inherit;text-decoration:none;padding:9px 12px;border:1px solid var(--line);border-radius:7px;color:var(--ink)}
+.levels{justify-content:center;gap:6px;font-size:12px}
+.levels button{font-weight:800;border-radius:5px;padding:7px 13px;color:var(--muted)}
+.levels button[aria-pressed=true],.row a:hover,.row button:hover{background:#deebdc;color:#00532f}
+#status:not(:empty){font-weight:800;margin:0 0 10px;line-height:1.35}
+.wrap,article,footer{width:min(1040px,89%);margin:auto}
+.wrap section{padding:92px 0;border-bottom:1px solid var(--line);scroll-margin-top:54px}
+h2{margin:12px 0 20px}
+.wrap p,article p,dialog p,li{max-width:68ch;color:#394b41;margin:14px 0}
+.cards,ol,footer{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cards,ol{margin-top:36px;padding:0}
+.cards button{text-align:left;padding:0 0 20px;border:1px solid var(--line);background:#f7f9f2;border-radius:15px;overflow:hidden}
+.cards button:hover,.cards button[aria-pressed=true]{box-shadow:0 0 0 2px var(--green)}
+.cards canvas{position:static;display:block;height:150px;margin-bottom:20px}
+.cards em,.cards strong{display:block;margin:6px 18px}
+.cards em{color:var(--green);font-size:12px}
+.cards strong,h3{font-size:26px}
+li{list-style-position:inside;border-top:2px solid var(--green);padding-top:16px}
+li::marker{font-weight:bold;color:var(--green)}
+h3{margin:14px 0;color:var(--ink)}
+details{padding:19px 0;border-top:1px solid var(--line)}
+summary{font-size:19px;font-weight:700;cursor:pointer}
+footer{padding:68px 0;grid-template-columns:2fr repeat(3,1fr);font-size:15px}
+footer a,dialog a,label{display:block;text-decoration:none;margin:8px 0}
+footer strong{color:var(--green)}
+article{max-width:720px;padding:145px 0 90px;border-bottom:1px solid var(--line)}
+article h1{font-size:clamp(44px,6vw,78px);margin:24px 0 38px;overflow-wrap:anywhere}
+article h2{margin-top:48px;font-size:32px}
+article .sign{margin-top:24px}
+dialog{background:#f8faf2;color:inherit;width:min(450px,92%);padding:30px;border:0;border-radius:16px}
+dialog::backdrop{background:#11261f80}
+dialog h2{font-size:32px}
+.close{position:absolute;right:13px;top:5px;font-size:30px;width:40px}
+input{accent-color:var(--green);width:18px;height:18px;vertical-align:middle}
+@media(max-width:760px){
+.cards,ol{grid-template-columns:1fr}
+footer{grid-template-columns:1fr 1fr}
+.wrap section{padding:64px 0}
+.hero,.play .hero{height:max(760px,100svh)}
+.intro{padding-top:73px}.intro p,.intro strong{font-size:14px}
+.pin span{font-size:10px;padding:6px;letter-spacing:.3px}
+.pin{gap:17px}
+.light{left:92%;top:67%}.boat{left:10%;top:36%}
+nav{padding:0 12px;gap:9px}
+.sign{font-size:11px}
+.row{font-size:10px}.row button,.row a{padding:9px 7px}
+.panel{padding:15px 13px 10px}
+.primary{font-size:19px}
+.how{height:44px}
+#status:not(:empty){font-size:14px}
+}

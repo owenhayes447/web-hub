@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dentalprosparkai.com/sitemap.xml

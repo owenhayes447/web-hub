@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280">
+ <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="1.8" fill="#40424a"/></pattern></defs>
+ <rect width="600" height="280" fill="#141519"/><rect width="600" height="280" fill="url(#grid)"/>
+ <g transform="translate(45 -5) scale(.85)" stroke-linecap="round">
+ <polyline fill="none" stroke="#ff3935" stroke-width="6" points="44,265 145,265 145,80 455,80 455,0"/>
+ <circle cx="44" cy="265" r="13" fill="#ff3935"/>
+ <path stroke="white" stroke-width="9" d="M129 281l32 -32"/><path stroke="white" stroke-width="9" d="M129 96l32 -32"/><path stroke="white" stroke-width="9" d="M439 96l32 -32"/><path stroke="white" stroke-width="9" d="M439 159l32 32"/><path stroke="white" stroke-width="9" d="M249 191l32 -32"/><path stroke="white" stroke-width="9" d="M249 286l32 -32"/><path stroke="white" stroke-width="9" d="M519 254l32 32"/>
+ <circle cx="535" cy="70" r="17" stroke="#ffbf35" stroke-width="5" fill="none"/><circle cx="535" cy="70" r="6" fill="#ffbf35"/></g></svg>

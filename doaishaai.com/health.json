@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "slug": "doaishaai.com",
+  "brand": "Doaisha",
+  "vertical": "lifestyle",
+  "version": "v5_codex",
+  "mode": "pure_clone",
+  "crypto_pay": {
+    "enabled": true,
+    "assets": [
+      "USDT_BEP20",
+      "BTC"
+    ]
+  }
+}

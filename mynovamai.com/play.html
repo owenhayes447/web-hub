@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Light puzzle studio | Mynovam</title>
+<meta name="description" content="Play all six Mynovam mirror challenges. Switch difficulty, expand the board and improve your best move count."><link rel="canonical" href="https://mynovamai.com/play.html">
+<link rel="icon" href="./favicon.svg"><link rel="stylesheet" href="./_assets/styles.css"><script defer src="./_assets/app.js"></script>
+<script defer src="./_assets/crypto-pay.js"></script>
+</head><body class="play">
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Main"><a href="./" aria-label="Mynovam home"><img width="148" height="30" src="./_assets/brand-logo.svg" alt="Mynovam"></a>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu ☰</button>
+<div id="links"><a href="./#guide">How to play</a><a href="./play.html#levels">Challenges</a><a href="./about.html">About</a></div>
+<a class="btn light" href="./play.html">Play now</a></nav></header>
+<main id="main"><section class="arena wrap"><h1>Puzzle <em>studio.</em></h1><div class="studio" id="studio">
+<div class="board"><div class="tools"><strong id="level">Level 01</strong><span id="moves" aria-live="polite">0 moves</span>
+<button id="reset" aria-label="Reset level" title="Reset level"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+<button id="expand" aria-label="Expand puzzle" title="Toggle full screen"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button></div>
+<div class="field"><canvas width="1200" height="680" tabindex="0" aria-label="Mirror puzzle. Use arrow keys to select a mirror and Enter to turn it." aria-describedby="state"></canvas>
+<div id="win" hidden><h2>Target lit!</h2><p></p><button class="btn" id="next">Next level</button></div></div>
+</div>
+<div class="under"><div class="choice" role="group" aria-label="Difficulty"><button aria-pressed="true">Easy</button><button>Medium</button><button>Hard</button></div><span>Tap a mirror to rotate</span></div>
+<span id="state" class="sr" aria-live="polite"></span></div></section><section class="gray" id="levels"><div class="wrap"><div class="row"><h2>Choose a <em>challenge.</em></h2></div><div class="grid"><button class="card" data-level="0"><img src="./_assets/path0.svg" alt=""><span>01 / Easy</span><b>First light <i>↗</i></b></button><button class="card" data-level="1"><img src="./_assets/path1.svg" alt=""><span>02 / Easy</span><b>Switchback <i>↗</i></b></button><button class="card" data-level="2"><img src="./_assets/path2.svg" alt=""><span>03 / Medium</span><b>Double fold <i>↗</i></b></button><button class="card" data-level="3"><img src="./_assets/path3.svg" alt=""><span>04 / Medium</span><b>Cross current <i>↗</i></b></button><button class="card" data-level="4"><img src="./_assets/path4.svg" alt=""><span>05 / Hard</span><b>Night shift <i>↗</i></b></button><button class="card" data-level="5"><img src="./_assets/path5.svg" alt=""><span>06 / Hard</span><b>Afterglow <i>↗</i></b></button></div></div></section></main>
+<footer><div class="wrap columns">
+<div><a href="./"><img width="148" height="30" src="./_assets/brand-logo.svg" alt="Mynovam"></a><p>Light puzzles for quiet moments.</p></div>
+<div><strong>Play</strong><a href="./play.html">Puzzle studio</a><a href="./play.html#levels">All challenges</a></div>
+<div><strong>Guide</strong><a href="./#guide">How to play</a><a href="./#tips">Puzzle tips</a></div>
+<div><strong>Mynovam</strong><a href="./about.html">About us</a><a href="./privacy.html">Privacy notice</a></div>
+</div><div class="wrap credit">© 2027 Mynovam <span>mynovamai.com</span></div></footer>
+</body></html>

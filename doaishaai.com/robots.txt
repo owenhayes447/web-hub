@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://doaishaai.com/sitemap.xml

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mynovamai.com/sitemap.xml

@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "slug": "orbikai.com",
+  "brand": "Orbik",
+  "vertical": "games",
+  "version": "v5_codex",
+  "mode": "pure_clone",
+  "crypto_pay": {
+    "enabled": true,
+    "assets": [
+      "USDT_BEP20",
+      "BTC"
+    ]
+  }
+}
